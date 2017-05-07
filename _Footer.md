@@ -1,1 +1,1 @@
-                   [Webmaster & Designer resource centre](Http://www.newworldhost.co.uk)
+[Webmaster & Designer resource centre](Http://www.newworldhost.co.uk)
