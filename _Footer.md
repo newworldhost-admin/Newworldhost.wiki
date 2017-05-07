@@ -1,1 +1,1 @@
-[Webmaster & Designer resource centre](Http://www.newworldhost.co.uk target="_blank")
+<Http://www.newworldhost.co.uk target="_blank">
